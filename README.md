@@ -4,11 +4,11 @@ I am RoyallyFlushed, or Royal for short. Some of my publicly released work is be
 
 ### About
 
-I'm a Cyber Security & Forensic Computing Graduate with interests in backend systems, networking and security. I love learning how things work and why they work the way they do.
+BSc in Cyber Security & Forensic Computing
 
-- Current Senior Engineer @ Voldex on "Driving Empire"
+- Current Lead Engineer, Driving Empire @ Voldex
 - Former Lead Engineer @ Karta Creative
-- Former Developer @ BloxByte Games on "Ghost Simulator"
+- Former Developer, Ghost Simulator @ BloxByte Games
 
 <br/>
 <h3 align="center">Languages and Tools</h3>
